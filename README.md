@@ -41,5 +41,5 @@
 ## Tech Stack
 Python | Pandas | NumPy | Scikit-learn | Streamlit | Matplotlib | Seaborn
 
-## 📬 Connect
+## Connect
 [LinkedIn](your-link) | [Email](mailto:sapashk@gmail.com)
