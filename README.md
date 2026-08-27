@@ -1,18 +1,18 @@
-# 🤖 ML Projects Portfolio
+# ML Projects Portfolio
 
 > A curated collection of Machine Learning projects by Sapashk K S
 > B.Sc CS (AI & Data Science) | IBM Certified Data Scientist
 
-## 📁 Project Categories
+## Project Categories
 
-### 📈 Regression
+### Regression
 | Project | Algorithm | Description |
 |---|---|---|
 | Airbnb Price Prediction | Random Forest | Predicts rental prices |
 | RF-Regression | Random Forest | Regression analysis |
 | Subscription Prediction | Logistic/LR | Streamlit deployed app |
 
-### 🎯 Classification
+### Classification
 | Project | Algorithm | Description |
 |---|---|---|
 | Spam Detection | NLP + ML | Email spam classifier |
@@ -20,25 +20,25 @@
 | RF-Classifier | Random Forest | Classification model |
 | ARR Popularity Prediction | ML | Music popularity |
 
-### 🔵 Clustering
+### Clustering
 | Project | Algorithm | Description |
 |---|---|---|
 | K-Means | K-Means | Customer segmentation |
 | H-Clustering | Hierarchical | Dendogram analysis |
 | DB-Scan | DBSCAN | Density-based clustering |
 
-### 🌿 Decision Trees
+### Decision Trees
 | Project | Algorithm | Description |
 |---|---|---|
 | DT-Mushroom | Decision Tree | Mushroom classification |
 | C-Validation | Cross Validation | Model validation study |
 
-### 🎵 Music Analytics
+### Music Analytics
 | Project | Algorithm | Description |
 |---|---|---|
 | SpotifyLR | Logistic Regression | Spotify popularity LR |
 
-## 🛠️ Tech Stack
+## Tech Stack
 Python | Pandas | NumPy | Scikit-learn | Streamlit | Matplotlib | Seaborn
 
 ## 📬 Connect
